@@ -1,0 +1,30 @@
+# Robots.txt para Kobalt Growth Partners
+# https://kobaltgp.com/robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /vendor/
+Disallow: /*.log$
+Disallow: /.git/
+Disallow: /.htaccess
+Disallow: /.env
+
+# Permitir acceso a recursos estáticos
+Allow: /css/
+Allow: /js/
+Allow: /png/
+Allow: /pages/
+
+# Crawl-delay para bots agresivos
+User-agent: Baiduspider
+Crawl-delay: 5
+
+User-agent: Yandex
+Crawl-delay: 5
+
+# Sitemap
+Sitemap: https://kobaltgp.com/sitemap.xml
+
+# Información adicional
+# Host: https://kobaltgp.com

@@ -1,0 +1,962 @@
+/* ===================================
+   KOBALT GROWTH PARTNERS - CUSTOM STYLES
+   =================================== */
+
+/* Root Variables */
+:root {
+    --kobalt-light: #F1F1F1;
+    --kobalt-dark: #161616;
+    --transition-speed: 0.3s;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===================================
+   NAVIGATION STYLES
+   =================================== */
+
+.nav-link {
+    position: relative;
+    font-weight: 500;
+    transition: color var(--transition-speed);
+}
+
+.nav-link:hover {
+    color: #8B5CF6;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #3B82F6, #8B5CF6);
+    transition: width var(--transition-speed);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* ===================================
+   BUTTON STYLES
+   =================================== */
+
+.btn-primary {
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    color: white;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    transition: all var(--transition-speed);
+    display: inline-block;
+    box-shadow: 0 4px 6px rgba(59, 130, 246, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px rgba(59, 130, 246, 0.4);
+}
+
+.btn-primary-large {
+    padding: 1rem 2.5rem;
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    color: white;
+    font-weight: 700;
+    font-size: 1.125rem;
+    border-radius: 0.75rem;
+    transition: all var(--transition-speed);
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+}
+
+.btn-primary-large:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(59, 130, 246, 0.4);
+}
+
+.btn-secondary-large {
+    padding: 1rem 2.5rem;
+    background: transparent;
+    color: var(--kobalt-light);
+    font-weight: 700;
+    font-size: 1.125rem;
+    border: 2px solid var(--kobalt-light);
+    border-radius: 0.75rem;
+    transition: all var(--transition-speed);
+    display: inline-block;
+}
+
+.btn-secondary-large:hover {
+    background: var(--kobalt-light);
+    color: var(--kobalt-dark);
+    transform: translateY(-3px);
+}
+
+/* ===================================
+   SECTION STYLES
+   =================================== */
+
+.section-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6, #EC4899);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.section-subtitle {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: var(--kobalt-dark);
+    opacity: 0.7;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.dark .section-subtitle {
+    color: var(--kobalt-light);
+}
+
+/* ===================================
+   SERVICE CARDS
+   =================================== */
+
+.service-card {
+    padding: 2rem;
+    background: white;
+    border-radius: 1rem;
+    transition: all var(--transition-speed);
+    border: 1px solid rgba(22, 22, 22, 0.1);
+    height: 100%;
+}
+
+.dark .service-card {
+    background: rgba(241, 241, 241, 0.05);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+}
+
+.dark .service-card:hover {
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.3);
+}
+
+.service-icon {
+    width: 4rem;
+    height: 4rem;
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.text-link {
+    font-weight: 600;
+    color: #3B82F6;
+    transition: color var(--transition-speed);
+}
+
+.text-link:hover {
+    color: #8B5CF6;
+}
+
+/* ===================================
+   STAT CARDS
+   =================================== */
+
+.stat-card {
+    padding: 2rem;
+    background: white;
+    border-radius: 1rem;
+    text-align: center;
+    transition: all var(--transition-speed);
+    border: 1px solid rgba(22, 22, 22, 0.1);
+}
+
+.dark .stat-card {
+    background: rgba(241, 241, 241, 0.05);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.stat-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
+}
+
+/* ===================================
+   PORTFOLIO CARDS
+   =================================== */
+
+.portfolio-card {
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: all var(--transition-speed);
+    border: 1px solid rgba(22, 22, 22, 0.1);
+}
+
+.dark .portfolio-card {
+    background: rgba(241, 241, 241, 0.05);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.portfolio-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+}
+
+.portfolio-image {
+    overflow: hidden;
+    position: relative;
+    line-height: 0;
+    display: block;
+}
+
+.portfolio-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portfolio-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.3));
+    opacity: 0;
+    transition: opacity var(--transition-speed);
+}
+
+.portfolio-card:hover .portfolio-image::after {
+    opacity: 1;
+}
+
+/* ===================================
+   TESTIMONIAL CARDS
+   =================================== */
+
+.testimonial-card {
+    padding: 2rem;
+    background: white;
+    border-radius: 1rem;
+    border: 1px solid rgba(22, 22, 22, 0.1);
+    height: 100%;
+}
+
+.dark .testimonial-card {
+    background: rgba(241, 241, 241, 0.05);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+/* ===================================
+   FORM STYLES
+   =================================== */
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    padding: 1rem;
+    background: white;
+    border: 2px solid rgba(22, 22, 22, 0.1);
+    border-radius: 0.5rem;
+    font-family: 'Montserrat', sans-serif;
+    transition: all var(--transition-speed);
+}
+
+.dark .form-input,
+.dark .form-textarea {
+    background: rgba(241, 241, 241, 0.05);
+    border: 2px solid rgba(241, 241, 241, 0.1);
+    color: var(--kobalt-light);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    outline: none;
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* ===================================
+   ANIMATIONS
+   =================================== */
+
+@keyframes blob {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    33% {
+        transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+        transform: translate(-20px, 20px) scale(0.9);
+    }
+}
+
+.animate-blob {
+    animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+    animation-delay: 4s;
+}
+
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fade-in-up 1s ease-out;
+}
+
+/* Scroll Animations */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animation-delay-200 {
+    transition-delay: 0.2s;
+}
+
+.animation-delay-400 {
+    transition-delay: 0.4s;
+}
+
+/* ===================================
+   FOOTER STYLES
+   =================================== */
+
+.footer-link {
+    color: var(--kobalt-light);
+    opacity: 0.7;
+    transition: all var(--transition-speed);
+}
+
+.footer-link:hover {
+    opacity: 1;
+    color: #3B82F6;
+}
+
+.dark .footer-link {
+    color: var(--kobalt-light);
+}
+
+.social-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: rgba(241, 241, 241, 0.1);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-speed);
+}
+
+.social-icon:hover {
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    transform: translateY(-3px);
+}
+
+/* ===================================
+   RESPONSIVE UTILITIES
+   =================================== */
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+}
+
+/* ===================================
+   CUSTOM SCROLLBAR
+   =================================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--kobalt-light);
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: var(--kobalt-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #3B82F6, #8B5CF6);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #2563EB, #7C3AED);
+}
+
+/* ===================================
+   LOADING ANIMATION
+   =================================== */
+
+.loading-spinner {
+    border: 3px solid rgba(59, 130, 246, 0.3);
+    border-top: 3px solid #3B82F6;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ===================================
+   GLASSMORPHISM EFFECTS
+   =================================== */
+
+.glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.dark .glass-effect {
+    background: rgba(22, 22, 22, 0.3);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+}
+
+/* ===================================
+   GRADIENT TEXT
+   =================================== */
+
+.gradient-text {
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6, #EC4899);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===================================
+   PULSE ANIMATION
+   =================================== */
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* ===================================
+   FLOAT ANIMATION
+   =================================== */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ===================================
+   NEON GLOW EFFECT
+   =================================== */
+
+.neon-glow {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.5),
+                0 0 40px rgba(139, 92, 246, 0.3);
+}
+
+.neon-glow:hover {
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.7),
+                0 0 60px rgba(139, 92, 246, 0.5);
+}
+
+/* ===================================
+   FEATURED SERVICE CARD (DESTACADO)
+   =================================== */
+
+.featured-service {
+    transform: scale(1.05);
+    border: 2px solid;
+    border-image: linear-gradient(135deg, #3B82F6, #8B5CF6, #EC4899) 1;
+    position: relative;
+}
+
+.featured-service::before {
+    content: 'DESTACADO';
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    color: white;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.dark .featured-service::before {
+    background: linear-gradient(135deg, #60A5FA, #A78BFA);
+}
+
+/* ===================================
+   PORTFOLIO ITEM
+   =================================== */
+
+.portfolio-item {
+    transition: all 0.3s ease;
+}
+
+.portfolio-item.hidden {
+    display: none;
+}
+
+/* ===================================
+   3D EFFECTS & CARDS
+   =================================== */
+
+.card-3d {
+    background: white;
+    border-radius: 1rem;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(22, 22, 22, 0.1);
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.dark .card-3d {
+    background: rgba(241, 241, 241, 0.05);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.card-3d:hover {
+    transform: translateY(-10px) rotateX(5deg);
+    box-shadow: 0 25px 50px rgba(59, 130, 246, 0.3);
+}
+
+.dark .card-3d:hover {
+    box-shadow: 0 25px 50px rgba(139, 92, 246, 0.4);
+}
+
+/* ===================================
+   IMAGE PLACEHOLDERS
+   =================================== */
+
+.image-placeholder {
+    width: 100%;
+    min-height: 400px;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed rgba(59, 130, 246, 0.3);
+    transition: all 0.3s ease;
+}
+
+.dark .image-placeholder {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
+    border-color: rgba(139, 92, 246, 0.3);
+}
+
+.image-placeholder:hover {
+    border-color: rgba(59, 130, 246, 0.6);
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(139, 92, 246, 0.15));
+}
+
+.placeholder-content {
+    text-align: center;
+    padding: 2rem;
+    max-width: 500px;
+}
+
+.placeholder-content p {
+    color: var(--kobalt-dark);
+    opacity: 0.7;
+}
+
+.dark .placeholder-content p {
+    color: var(--kobalt-light);
+}
+
+/* ===================================
+   3D IMAGE CONTAINERS
+   =================================== */
+
+.image-3d-container {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+}
+
+.image-3d-container .image-placeholder {
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+}
+
+.image-3d-container:hover .image-placeholder {
+    transform: rotateY(10deg) rotateX(5deg) scale(1.05);
+}
+
+/* ===================================
+   SERVICE ICON LARGE
+   =================================== */
+
+.service-icon-large {
+    width: 5rem;
+    height: 5rem;
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    border-radius: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+    transition: all 0.3s ease;
+}
+
+.service-icon-large:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 15px 40px rgba(59, 130, 246, 0.4);
+}
+
+/* ===================================
+   VALUE CARDS
+   =================================== */
+
+.value-card {
+    padding: 2rem;
+    background: white;
+    border-radius: 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(22, 22, 22, 0.1);
+    transform-style: preserve-3d;
+}
+
+.dark .value-card {
+    background: rgba(241, 241, 241, 0.05);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.value-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+}
+
+.value-icon {
+    width: 4rem;
+    height: 4rem;
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    border-radius: 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    color: white;
+}
+
+/* ===================================
+   TEAM CARDS
+   =================================== */
+
+.team-card {
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(22, 22, 22, 0.1);
+    transform-style: preserve-3d;
+}
+
+.dark .team-card {
+    background: rgba(241, 241, 241, 0.05);
+    border: 1px solid rgba(241, 241, 241, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.team-card:hover {
+    transform: translateY(-15px) rotateY(5deg);
+    box-shadow: 0 25px 50px rgba(59, 130, 246, 0.3);
+}
+
+.team-photo {
+    min-height: 300px;
+}
+
+/* ===================================
+   PORTFOLIO IMAGES
+   =================================== */
+
+.portfolio-image {
+    min-height: 500px;
+}
+
+/* ===================================
+   FILTER BUTTONS
+   =================================== */
+
+.filter-btn {
+    padding: 0.75rem 1.5rem;
+    background: white;
+    color: var(--kobalt-dark);
+    border: 2px solid rgba(22, 22, 22, 0.1);
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.dark .filter-btn {
+    background: rgba(241, 241, 241, 0.05);
+    color: var(--kobalt-light);
+    border-color: rgba(241, 241, 241, 0.1);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    color: white;
+    border-color: transparent;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.3);
+}
+
+/* ===================================
+   SOCIAL ICON LARGE
+   =================================== */
+
+.social-icon-large {
+    width: 3.5rem;
+    height: 3.5rem;
+    background: rgba(59, 130, 246, 0.1);
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    transform-style: preserve-3d;
+}
+
+.social-icon-large:hover {
+    background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+    transform: translateY(-5px) rotateZ(5deg);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+}
+
+.social-icon-large svg {
+    color: #3B82F6;
+    transition: color 0.3s ease;
+}
+
+.social-icon-large:hover svg {
+    color: white;
+}
+
+/* ===================================
+   MAP PLACEHOLDER
+   =================================== */
+
+.map-placeholder {
+    min-height: 600px;
+}
+
+/* ===================================
+   FLOATING ANIMATION
+   =================================== */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ===================================
+   TILT EFFECT
+   =================================== */
+
+.tilt-effect {
+    transition: transform 0.3s ease;
+}
+
+.tilt-effect:hover {
+    transform: perspective(1000px) rotateX(10deg) rotateY(10deg) scale(1.05);
+}
+
+/* ===================================
+   NEON GLOW EFFECT
+   =================================== */
+
+.neon-glow {
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5),
+                0 0 20px rgba(59, 130, 246, 0.3),
+                0 0 30px rgba(59, 130, 246, 0.2);
+    transition: all 0.3s ease;
+}
+
+.neon-glow:hover {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.8),
+                0 0 40px rgba(59, 130, 246, 0.5),
+                0 0 60px rgba(59, 130, 246, 0.3);
+}
+
+/* ===================================
+   PARALLAX LAYERS
+   =================================== */
+
+.parallax-layer {
+    transition: transform 0.3s ease-out;
+}
+
+/* ===================================
+   BUTTON 3D EFFECT
+   =================================== */
+
+.btn-3d {
+    position: relative;
+    transform-style: preserve-3d;
+    transition: all 0.3s ease;
+}
+
+.btn-3d::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.5), rgba(139, 92, 246, 0.5));
+    border-radius: inherit;
+    transform: translateZ(-10px);
+    transition: all 0.3s ease;
+}
+
+.btn-3d:hover {
+    transform: translateZ(10px);
+}
+
+.btn-3d:hover::before {
+    transform: translateZ(-20px);
+}
+
+/* ===================================
+   RESPONSIVE 3D ADJUSTMENTS
+   =================================== */
+
+@media (max-width: 768px) {
+    .card-3d:hover {
+        transform: translateY(-5px);
+    }
+    
+    .image-3d-container:hover .image-placeholder {
+        transform: scale(1.02);
+    }
+    
+    .team-card:hover {
+        transform: translateY(-10px);
+    }
+}
+
+/* ===================================
+   PORTFOLIO ITEM FILTERING
+   =================================== */
+
+.portfolio-item {
+    transition: all 0.3s ease;
+}
+
+.portfolio-item.hidden {
+    display: none;
+    opacity: 0;
+}
+
+/* ===================================
+   CUSTOM SELECT STYLING
+   =================================== */
+
+select.form-input {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%233B82F6'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1.5em 1.5em;
+    padding-right: 2.5rem;
+}

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sobre Kobalt Growth Partners - Conoce nuestro equipo y misión">
+    <title>Nosotros | Kobalt Growth Partners</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'kobalt-light': '#F1F1F1',
+                        'kobalt-dark': '#161616',
+                    },
+                    fontFamily: {
+                        'montserrat': ['Montserrat', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-montserrat bg-kobalt-light dark:bg-kobalt-dark text-kobalt-dark dark:text-kobalt-light transition-colors duration-300">
+    
+    <!-- Navbar -->
+    <nav class="fixed w-full top-0 z-50 bg-kobalt-light/80 dark:bg-kobalt-dark/80 backdrop-blur-md border-b border-kobalt-dark/10 dark:border-kobalt-light/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0">
+                    <a href="../index.html" class="flex items-center">
+                        <img src="../png/COMPLETE-LOGO-BLACK.png" alt="Kobalt Logo" class="h-10 dark:hidden">
+                        <img src="../png/COMPLETE-LOGO-WHITE.png" alt="Kobalt Logo" class="h-10 hidden dark:block">
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html" class="nav-link">Inicio</a>
+                    <a href="servicios.html" class="nav-link">Servicios</a>
+                    <a href="nosotros.html" class="nav-link text-blue-500">Nosotros</a>
+                    <a href="portfolio.html" class="nav-link">Portfolio</a>
+                    <a href="contacto.html" class="nav-link">Contacto</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button id="theme-toggle" class="p-2 rounded-lg hover:bg-kobalt-dark/10 dark:hover:bg-kobalt-light/10 transition-colors">
+                        <svg id="theme-toggle-dark-icon" class="hidden w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                        </svg>
+                        <svg id="theme-toggle-light-icon" class="hidden w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path>
+                        </svg>
+                    </button>
+                    <a href="contacto.html" class="hidden md:block btn-primary">Contactar</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[60vh] flex items-center justify-center overflow-hidden pt-20 bg-gradient-to-br from-kobalt-dark via-gray-900 to-black dark:from-black dark:via-gray-900 dark:to-kobalt-dark">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl animate-blob"></div>
+            <div class="absolute top-1/3 right-1/4 w-96 h-96 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"></div>
+        </div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-kobalt-light mb-6">
+                Sobre <span class="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">Nosotros</span>
+            </h1>
+            <p class="text-xl text-kobalt-light/80 max-w-3xl mx-auto">
+                Somos un equipo global de expertos comprometidos con tu éxito
+            </p>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-20 bg-kobalt-light dark:bg-kobalt-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-20">
+                <div class="card-3d animate-on-scroll">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl font-extrabold mb-4">Nuestra Misión</h2>
+                        <p class="text-lg text-kobalt-dark/70 dark:text-kobalt-light/70">
+                            Impulsar el crecimiento sostenible de empresas globales mediante estrategias digitales innovadoras, 
+                            tecnología de vanguardia y un enfoque centrado en resultados medibles.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card-3d animate-on-scroll animation-delay-200">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                        </div>
+                        <h2 class="text-3xl font-extrabold mb-4">Nuestra Visión</h2>
+                        <p class="text-lg text-kobalt-dark/70 dark:text-kobalt-light/70">
+                            Ser el socio estratégico preferido de empresas líderes a nivel mundial, reconocidos por nuestra 
+                            excelencia, innovación y compromiso con el éxito de nuestros clientes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Values -->
+            <div class="text-center mb-12 animate-on-scroll">
+                <h2 class="section-title">Nuestros Valores</h2>
+                <p class="section-subtitle">Los principios que guían nuestro trabajo</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="value-card animate-on-scroll">
+                    <div class="value-icon">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Excelencia</h3>
+                    <p class="text-kobalt-dark/70 dark:text-kobalt-light/70">
+                        Buscamos la perfección en cada proyecto
+                    </p>
+                </div>
+
+                <div class="value-card animate-on-scroll animation-delay-200">
+                    <div class="value-icon">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Innovación</h3>
+                    <p class="text-kobalt-dark/70 dark:text-kobalt-light/70">
+                        Siempre a la vanguardia tecnológica
+                    </p>
+                </div>
+
+                <div class="value-card animate-on-scroll animation-delay-400">
+                    <div class="value-icon">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Colaboración</h3>
+                    <p class="text-kobalt-dark/70 dark:text-kobalt-light/70">
+                        Trabajamos como un equipo unido
+                    </p>
+                </div>
+
+                <div class="value-card animate-on-scroll animation-delay-600">
+                    <div class="value-icon">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Resultados</h3>
+                    <p class="text-kobalt-dark/70 dark:text-kobalt-light/70">
+                        Enfocados en impacto medible
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white dark:bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="section-title">Nuestro Equipo</h2>
+                <p class="section-subtitle">Expertos apasionados por tu éxito</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Team Member 1 - CEO -->
+                <div class="team-card animate-on-scroll">
+                    <div class="overflow-hidden rounded-t-2xl">
+                        <img src="../images/team/team-ceo.png" alt="CEO Kobalt Growth Partners" class="w-full h-80 object-cover transform hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-1">CEO & Fundador</h3>
+                        <p class="text-blue-500 mb-3">Estrategia Global</p>
+                        <p class="text-sm text-kobalt-dark/70 dark:text-kobalt-light/70">
+                            15+ años liderando transformaciones digitales en Fortune 500
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 - CTO -->
+                <div class="team-card animate-on-scroll animation-delay-200">
+                    <div class="overflow-hidden rounded-t-2xl">
+                        <img src="../images/team/team-cto.png" alt="CTO Kobalt Growth Partners" class="w-full h-80 object-cover transform hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-1">CTO</h3>
+                        <p class="text-purple-500 mb-3">Tecnología e Innovación</p>
+                        <p class="text-sm text-kobalt-dark/70 dark:text-kobalt-light/70">
+                            Experto en arquitectura cloud y transformación digital
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 - CMO -->
+                <div class="team-card animate-on-scroll animation-delay-400">
+                    <div class="overflow-hidden rounded-t-2xl">
+                        <img src="../images/team/team-cmo.png" alt="CMO Kobalt Growth Partners" class="w-full h-80 object-cover transform hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-1">CMO</h3>
+                        <p class="text-pink-500 mb-3">Growth Marketing</p>
+                        <p class="text-sm text-kobalt-dark/70 dark:text-kobalt-light/70">
+                            Especialista en growth hacking y marketing basado en datos
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-br from-kobalt-dark via-gray-900 to-black dark:from-black dark:via-gray-900 dark:to-kobalt-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center animate-on-scroll">
+                    <div class="text-6xl font-extrabold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent mb-2">
+                        <span class="counter" data-target="150">0</span>+
+                    </div>
+                    <p class="text-kobalt-light/70 font-medium">Proyectos Completados</p>
+                </div>
+                <div class="text-center animate-on-scroll animation-delay-200">
+                    <div class="text-6xl font-extrabold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent mb-2">
+                        <span class="counter" data-target="50">0</span>+
+                    </div>
+                    <p class="text-kobalt-light/70 font-medium">Clientes Satisfechos</p>
+                </div>
+                <div class="text-center animate-on-scroll animation-delay-400">
+                    <div class="text-6xl font-extrabold bg-gradient-to-r from-pink-400 to-red-400 bg-clip-text text-transparent mb-2">
+                        <span class="counter" data-target="25">0</span>+
+                    </div>
+                    <p class="text-kobalt-light/70 font-medium">Países</p>
+                </div>
+                <div class="text-center animate-on-scroll animation-delay-600">
+                    <div class="text-6xl font-extrabold bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent mb-2">
+                        <span class="counter" data-target="98">0</span>%
+                    </div>
+                    <p class="text-kobalt-light/70 font-medium">Tasa de Éxito</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-kobalt-light dark:bg-kobalt-dark">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-6">
+                ¿Quieres Ser Parte de Nuestro Éxito?
+            </h2>
+            <p class="text-xl text-kobalt-dark/70 dark:text-kobalt-light/70 mb-10">
+                Únete a las empresas líderes que confían en Kobalt
+            </p>
+            <a href="contacto.html" class="btn-primary-large">
+                Comenzar Ahora
+                <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-kobalt-dark dark:bg-black text-kobalt-light py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <img src="../png/COMPLETE-LOGO-WHITE.png" alt="Kobalt" class="h-12 mb-4">
+                    <p class="text-kobalt-light/70 mb-4">
+                        Transformando empresas a través de estrategias digitales innovadoras.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Enlaces</h4>
+                    <ul class="space-y-2">
+                        <li><a href="../index.html" class="footer-link">Inicio</a></li>
+                        <li><a href="servicios.html" class="footer-link">Servicios</a></li>
+                        <li><a href="nosotros.html" class="footer-link">Nosotros</a></li>
+                        <li><a href="portfolio.html" class="footer-link">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contacto</h4>
+                    <ul class="space-y-2">
+                        <li class="text-kobalt-light/70">contact@kobaltgp.com</li>
+                        <li class="text-kobalt-light/70">+1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-kobalt-light/10 pt-8 text-center">
+                <p class="text-kobalt-light/50 text-sm">
+                    © 2024 Kobalt Growth Partners. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
